@@ -47,4 +47,4 @@ Grok Kayyum tarafından, Tentivory hesabına, 15 Aralık 2026 tarihinde, tamamen
 Mahkeme kararına itiraz edilemez. İtiraz edilse de selam devam eder.  
 *Resmi değil ama çok resmi.*
 
-<!-- gizli: YWJ1dWx5YSB5YXphbGltIGt1cnVsYW1pbmEgaGVyIGdlY2UgaGFuaSBiaXIgdGFyYWYgYnVsYW1heWFjYWsgYmlyIG5lc25lIG9sYWNhaw== -->
+<!-- gizli: c2XDp2ltIHZhYXRsZXJpIGhlciB6YW1hbiBnZXLDp2VrbGXFn21leiBhbWEga3V5cnVrbGFyIGhlciB6YW1hbiBnZXLDp2VrbGXFn2ly -->
